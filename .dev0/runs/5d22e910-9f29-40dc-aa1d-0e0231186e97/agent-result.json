@@ -1,0 +1,7 @@
+{
+  "status": "success",
+  "commitMessage": "feat: implement app layout and routing\n\n- Added react-router-dom for navigation\n- Created responsive Sidebar and Layout components using shadcn/ui\n- Set up routes for Home, Video Detail, and Settings\n- Added Sheet component for mobile navigation",
+  "prTitle": "Implement App Layout and Routing",
+  "prBody": "This PR implements the main application shell and routing for TubeVault.\n\nKey changes:\n- Installed `react-router-dom`.\n- Created `Layout` and `Sidebar` components.\n- Implemented responsive navigation with a mobile-friendly drawer (using shadcn/ui `Sheet`).\n- Configured routes for Home (Dashboard), Video Detail, and Settings.\n- Added placeholder pages for each route.",
+  "notes": "The layout uses a fixed sidebar on desktop and a burger menu with a drawer on mobile. React Router is configured to use the Layout component as a parent route."
+}

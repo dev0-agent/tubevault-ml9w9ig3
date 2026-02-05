@@ -15,7 +15,7 @@ Acceptance Criteria:
 - Store initializes from LocalStorage on load.
 - Methods exist to add, update, and delete videos.
 
-- [ ] ⏳ **Implement App Layout and Routing**
+- [x] ✅ **Implement App Layout and Routing**
   Create the main application shell using shadcn/ui components. Setup React Router with routes for Home (Dashboard) and Video Detail view. Create a responsive Sidebar/Navbar.
 
 Acceptance Criteria:

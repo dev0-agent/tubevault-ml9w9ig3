@@ -1,7 +1,21 @@
-import { ComponentExample } from "@/components/component-example";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { Layout } from "@/components/Layout";
+import Home from "@/pages/Home";
+import VideoDetail from "@/pages/VideoDetail";
+import Settings from "@/pages/Settings";
 
 export function App() {
-return <ComponentExample />;
+  return (
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Layout />}>
+          <Route index element={<Home />} />
+          <Route path="video/:id" element={<VideoDetail />} />
+          <Route path="settings" element={<Settings />} />
+        </Route>
+      </Routes>
+    </BrowserRouter>
+  );
 }
 
 export default App;
